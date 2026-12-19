@@ -1,3 +1,6 @@
+# 2.0.494.716
+Update to client 494 (Dec 17th 2026).
+
 # 2.0.491.716
 Update to client 491 (Nov 20th 2026).
 
